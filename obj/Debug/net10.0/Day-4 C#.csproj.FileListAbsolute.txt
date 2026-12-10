@@ -1,0 +1,14 @@
+C:\Users\2025\Desktop\Day-4 C#\bin\Debug\net10.0\Day-4 C#.exe
+C:\Users\2025\Desktop\Day-4 C#\bin\Debug\net10.0\Day-4 C#.deps.json
+C:\Users\2025\Desktop\Day-4 C#\bin\Debug\net10.0\Day-4 C#.runtimeconfig.json
+C:\Users\2025\Desktop\Day-4 C#\bin\Debug\net10.0\Day-4 C#.dll
+C:\Users\2025\Desktop\Day-4 C#\bin\Debug\net10.0\Day-4 C#.pdb
+C:\Users\2025\Desktop\Day-4 C#\obj\Debug\net10.0\Day-4 C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2025\Desktop\Day-4 C#\obj\Debug\net10.0\Day-4 C#.AssemblyInfoInputs.cache
+C:\Users\2025\Desktop\Day-4 C#\obj\Debug\net10.0\Day-4 C#.AssemblyInfo.cs
+C:\Users\2025\Desktop\Day-4 C#\obj\Debug\net10.0\Day-4 C#.csproj.CoreCompileInputs.cache
+C:\Users\2025\Desktop\Day-4 C#\obj\Debug\net10.0\Day-4 C#.dll
+C:\Users\2025\Desktop\Day-4 C#\obj\Debug\net10.0\refint\Day-4 C#.dll
+C:\Users\2025\Desktop\Day-4 C#\obj\Debug\net10.0\Day-4 C#.pdb
+C:\Users\2025\Desktop\Day-4 C#\obj\Debug\net10.0\Day-4 C#.genruntimeconfig.cache
+C:\Users\2025\Desktop\Day-4 C#\obj\Debug\net10.0\ref\Day-4 C#.dll
